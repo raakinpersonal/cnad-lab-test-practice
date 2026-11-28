@@ -1,0 +1,1 @@
+{"dependencies":{"dotenv":"^16.4.5","express":"^4.19.2"},"description":"ET0745 CNAD lab test practice monolith: Service1 Members and Service2 Events in one app.js","main":"app.js","name":"cnad-practice-monolith","scripts":{"start":"node app.js"},"version":"1.0.0"}
